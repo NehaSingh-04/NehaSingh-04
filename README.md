@@ -7,7 +7,7 @@
 
 <h1>Neha Singh ♡</h1>
 
-<p><b>Software & Application Development</b></p>
+<p><b>Software Development | Project Management | Technology</b></p>
 
 <p><i>Software, technology & everything in between.</i></p>
 
@@ -25,11 +25,15 @@
 
 Hi, I'm Neha!
 
-My background is in Computer and Information Sciences, specialising in Application Development.
+My background is in Computer and Information Sciences, 
+specialising in Application Development.
 
-I enjoy exploring different areas of technology, from building applications and testing software to understanding how systems work behind the scenes.
+I enjoy exploring both the technical and business sides 
+of technology, from building and testing applications 
+to coordinating projects and improving digital products.
 
 - Based in South Africa
+- Currently a Junior Project Owner / Project Manager Intern at Langa
 - Interested in software development and project management
 - Experience in QA, web development and technical support
 - Always learning something new
@@ -38,43 +42,70 @@ I enjoy exploring different areas of technology, from building applications and 
 
 ## ♡ My Tech Stack
 
-### Languages
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cs,java,kotlin,ts,python,html,css&theme=light" />
+<img src="https://skillicons.dev/icons?i=cs,java,kotlin,ts,js,python&theme=light" />
 
-### Frameworks & Platforms
+### Web Development
 
-<img src="https://skillicons.dev/icons?i=dotnet,azure,mysql&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,dotnet&theme=light" />
 
-### Tools & Technologies
+### Cloud & Databases
 
-<img src="https://skillicons.dev/icons?i=git,github,linux&theme=light" />
+<img src="https://skillicons.dev/icons?i=azure,mysql&theme=light" />
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-F7B6C8?style=flat-square)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-E8D7FF?style=flat-square)
+![Azure Blob Storage](https://img.shields.io/badge/Azure_Blob_Storage-F7B6C8?style=flat-square)
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,visualstudio,vscode,androidstudio,notion&theme=light" />
 
 ### Other Areas
 
+![Project Management](https://img.shields.io/badge/Project_Management-F7B6C8?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile_Methodologies-E8D7FF?style=flat-square)
 ![Software Testing](https://img.shields.io/badge/Software_Testing-F7B6C8?style=flat-square)
 ![Networking](https://img.shields.io/badge/Networking-E8D7FF?style=flat-square)
 ![Automation](https://img.shields.io/badge/Automation-F7B6C8?style=flat-square)
-![Project Management](https://img.shields.io/badge/Project_Management-E8D7FF?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-F7B6C8?style=flat-square)
+![Requirements Management](https://img.shields.io/badge/Requirements_Management-E8D7FF?style=flat-square)
 
 ---
 
 ## ✧ Selected Projects
 
-A collection of projects developed throughout my studies.
+A collection of applications developed throughout my studies.
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| EventEase | Event, venue and booking management system | C#, ASP.NET Core MVC, Azure, SQL Server |
-| E-commerce Platform | Cloud-hosted e-commerce web application | C#, ASP.NET Core MVC, Azure |
-| Cybersecurity Chatbot | Interactive desktop application promoting cybersecurity awareness | C#, WPF |
+| [EventEase](https://github.com/NehaSingh-04/eventease-booking-system) | Cloud-based event, venue and booking management system | C#, ASP.NET Core MVC, Azure, SQL Server |
+| [ABC Retailers](https://github.com/NehaSingh-04/abc-retailers-ecommerce) | E-commerce platform with customer and administrator dashboards | C#, .NET 8, Azure SQL, Bootstrap |
+| [Cybersecurity Awareness Chatbot](https://github.com/NehaSingh-04/cybersecurity-awareness-chatbot) | Interactive chatbot with quizzes, task reminders and activity logging | C#, WPF, XAML, .NET 8 |
+| [EasyKanban](https://github.com/NehaSingh-04/easykanban-task-manager) | Desktop task management and reporting application | Java, Swing, JUnit |
 
 More projects will be added as I organise my university portfolio.
 
 ---
 
 ## ୨୧ Experience
+
+### Currently Working On
+
+**Junior Project Owner / Project Manager Intern — Langa**
+
+*June 2026 – Present*
+
+Supporting the development and ongoing improvement of Langa through:
+
+- Agile sprint planning and task coordination
+- Product requirements management
+- Development progress tracking
+- Collaboration with developers and frontend designers
+- Stakeholder communication
+- MVP refinement and product development
+
+### Previous Experience
 
 | Role | Organisation | Period |
 | :--- | :--- | :--- |

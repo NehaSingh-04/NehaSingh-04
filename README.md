@@ -73,20 +73,22 @@ to coordinating projects and improving digital products.
 
 ---
 
+
 ## ✧ Selected Projects
 
 A collection of applications developed throughout my studies.
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [EventEase](https://github.com/NehaSingh-04/eventease-booking-system) | Cloud-based event, venue and booking management system | C#, ASP.NET Core MVC, Azure, SQL Server |
-| [ABC Retailers](https://github.com/NehaSingh-04/abc-retailers-ecommerce) | E-commerce platform with customer and administrator dashboards | C#, .NET 8, Azure SQL, Bootstrap |
-| [Cybersecurity Awareness Chatbot](https://github.com/NehaSingh-04/cybersecurity-awareness-chatbot) | Interactive chatbot with quizzes, task reminders and activity logging | C#, WPF, XAML, .NET 8 |
-| [EasyKanban](https://github.com/NehaSingh-04/easykanban-task-manager) | Desktop task management and reporting application | Java, Swing, JUnit |
+| [![EventEase](https://img.shields.io/badge/EventEase-F7B6C8?style=for-the-badge&logo=github&logoColor=29232E)](https://github.com/NehaSingh-04/eventease-booking-system) | Cloud-based event, venue and booking management system | C#, ASP.NET Core MVC, Azure, SQL Server |
+| [![ABC Retailers](https://img.shields.io/badge/ABC_Retailers-F7B6C8?style=for-the-badge&logo=github&logoColor=29232E)](https://github.com/NehaSingh-04/azure-ecommerce-platform) | E-commerce platform with customer and administrator dashboards | C#, .NET 8, Azure SQL, Bootstrap |
+| [![Cybersecurity Chatbot](https://img.shields.io/badge/Cybersecurity_Chatbot-F7B6C8?style=for-the-badge&logo=github&logoColor=29232E)](https://github.com/NehaSingh-04/cybersecurity-awareness-chatbot) | Interactive chatbot with quizzes, task reminders and activity logging | C#, WPF, XAML, .NET 8 |
+| [![EasyKanban](https://img.shields.io/badge/EasyKanban-F7B6C8?style=for-the-badge&logo=github&logoColor=29232E)](https://github.com/NehaSingh-04/easykanban-task-manager) | Desktop task management and reporting application | Java, Swing, JUnit |
 
 More projects will be added as I organise my university portfolio.
 
 ---
+
 
 ## ୨୧ Experience
 

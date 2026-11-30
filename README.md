@@ -3,7 +3,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=200&section=header&text=Neha%20Singh&fontSize=48&fontColor=29232E&animation=fadeIn&fontAlignY=35&desc=Software%20%26%20Application%20Development&descAlignY=58&descSize=17" />
+<img width="100%" alt="Pink header" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=120&section=header" />
+
+<h1>Neha Singh ♡</h1>
+
+<p><b>Software & Application Development</b></p>
+
+<p><i>Software, technology & everything in between.</i></p>
 
 <a href="https://www.linkedin.com/in/neha-singh12/">
   <img src="https://img.shields.io/badge/LinkedIn-F7B6C8?style=for-the-badge&logo=linkedin&logoColor=29232E" />
@@ -92,10 +98,17 @@ Emeris (formerly IIE MSA) | 2024 – 2026
 
 ## Let's Connect ♡
 
-[LinkedIn](https://www.linkedin.com/in/neha-singh12/) • [Email](mailto:neha.singh.04.11.12@gmail.com)
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=100&section=footer" />
+<a href="https://www.linkedin.com/in/neha-singh12/">
+  <img src="https://img.shields.io/badge/LinkedIn-F7B6C8?style=for-the-badge&logo=linkedin&logoColor=29232E" />
+</a>
+<a href="mailto:neha.singh.04.11.12@gmail.com">
+  <img src="https://img.shields.io/badge/Email-E8D7FF?style=for-the-badge&logo=gmail&logoColor=29232E" />
+</a>
+
+<br />
+
+<img width="100%" alt="Pink footer" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=100&section=footer" />
 
 </div>

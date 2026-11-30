@@ -1,126 +1,101 @@
-<!-- Executive GitHub Profile | Light Pink Accent Theme -->
+
+<!-- Neha Singh | Developer Portfolio -->
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/YOUR_USERNAME" width="170" style="border-radius:50%; border:4px solid #f7b6c8;" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=200&section=header&text=Neha%20Singh&fontSize=48&fontColor=29232E&animation=fadeIn&fontAlignY=35&desc=Software%20%26%20Application%20Development&descAlignY=58&descSize=17" />
 
-<h1 style="margin-bottom:0;">Neha Singh</h1>
-
-<p style="margin-top:6px;">
-  <b>Computer Science & Systems</b> • <b>Networking</b> • <b>Technical Operations</b>
-</p>
-
-<p>
-  <a href="mailto:neha.singh.04.11.12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-f7b6c8?style=for-the-badge&logo=gmail&logoColor=111111" />
-  </a>
-  <a href="https://www.linkedin.com/in/neha-singh12">
-    <img src="https://img.shields.io/badge/LinkedIn-f7b6c8?style=for-the-badge&logo=linkedin&logoColor=111111" />
-  </a>
-  <img src="https://img.shields.io/badge/South%20Africa-f7b6c8?style=for-the-badge&logo=googlemaps&logoColor=111111" />
-</p>
+<a href="https://www.linkedin.com/in/neha-singh12/">
+  <img src="https://img.shields.io/badge/LinkedIn-F7B6C8?style=for-the-badge&logo=linkedin&logoColor=29232E" />
+</a>
+<a href="mailto:neha.singh.04.11.12@gmail.com">
+  <img src="https://img.shields.io/badge/Email-E8D7FF?style=for-the-badge&logo=gmail&logoColor=29232E" />
+</a>
+<img src="https://img.shields.io/badge/South_Africa-FFF0F5?style=for-the-badge&logo=googlemaps&logoColor=29232E" />
 
 </div>
 
----
+## ౨ৎ About Me
 
-## 👩‍💻 Professional Overview
+Hi, I'm Neha!
 
-I focus on building structured, reliable technical systems with strong foundations in networking, automation, and operational support.  
+My background is in Computer and Information Sciences, specialising in Application Development.
 
-My experience spans cross-functional technical coordination, structured data handling, and workflow optimization — always with clarity, efficiency, and scalability in mind.
+I enjoy exploring different areas of technology, from building applications and testing software to understanding how systems work behind the scenes.
 
----
-
-## 🧩 Core Competencies
-
-- **Network Design & Infrastructure**
-- **Computer Networking**
-- **Automation & Workflow Optimization**
-- **Structured Data Handling**
-- **Technical & Operational Support**
+- Based in South Africa
+- Interested in software development and project management
+- Experience in QA, web development and technical support
+- Always learning something new
 
 ---
 
-## 🛠 Technical Stack
+## ♡ My Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,linux,git,github,html,css,mysql&perline=8" />
-</p>
+### Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Networking-f7b6c8?style=flat&labelColor=fff0f5&color=f7b6c8" />
-  <img src="https://img.shields.io/badge/Automation-f7b6c8?style=flat&labelColor=fff0f5&color=f7b6c8" />
-  <img src="https://img.shields.io/badge/Data%20Systems-f7b6c8?style=flat&labelColor=fff0f5&color=f7b6c8" />
-</p>
+<img src="https://skillicons.dev/icons?i=cs,java,kotlin,ts,python,html,css&theme=light" />
 
----
+### Frameworks & Platforms
 
-## 💼 Professional Experience
+<img src="https://skillicons.dev/icons?i=dotnet,azure,mysql&theme=light" />
 
-### Albertron Industries — Operational & Technical Support  
-*Aug 2025 – Nov 2025*
+### Tools & Technologies
 
-Provided adaptable technical and operational support across multiple business units.
+<img src="https://skillicons.dev/icons?i=git,github,linux&theme=light" />
 
-Key Contributions:
-- Cross-team coordination and workflow support  
-- Market research and structured event data management  
-- Candidate shortlisting and communication processes  
-- Dataset organization and automation scripting  
-- External platform liaison ensuring compliant content sourcing  
+### Other Areas
+
+![Software Testing](https://img.shields.io/badge/Software_Testing-F7B6C8?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-E8D7FF?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-F7B6C8?style=flat-square)
+![Project Management](https://img.shields.io/badge/Project_Management-E8D7FF?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-F7B6C8?style=flat-square)
 
 ---
 
-### Academic Support — Computer Networks  
-*Mar 2025 – Oct 2025*
+## ✧ Selected Projects
 
-Delivered structured support on networking fundamentals, routing concepts, and lab implementation while fostering independent problem-solving.
+A collection of projects developed throughout my studies.
 
----
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| EventEase | Event, venue and booking management system | C#, ASP.NET Core MVC, Azure, SQL Server |
+| E-commerce Platform | Cloud-hosted e-commerce web application | C#, ASP.NET Core MVC, Azure |
+| Cybersecurity Chatbot | Interactive desktop application promoting cybersecurity awareness | C#, WPF |
 
-## 🚀 Highlighted Project
-
-### 🔹 Operations Management Console Application
-
-A structured, object-oriented application designed to manage workflow tasks, validate user input, and process organized data through modular architecture.
-
-Core Features:
-- Robust input validation and structured error handling  
-- Clear separation of business logic and control flow  
-- Modular class-based design for maintainability  
-- Scalable processing structure  
-
-Built with a focus on clarity, reliability, and structured system design.
+More projects will be added as I organise my university portfolio.
 
 ---
 
-## 🎖 Recognition
+## ୨୧ Experience
 
-- Golden Key International Honour Society  
-- Student Top Achiever Award  
-
----
-
-## 🌍 Languages
-
-- English (Native / Bilingual)  
-- Afrikaans (Professional Working)
+| Role | Organisation | Period |
+| :--- | :--- | :--- |
+| Quality Assurance Intern | Albertron Industries | Aug – Nov 2026 |
+| Web Development Intern | Albertron Industries | Jan – Apr 2026 |
+| Operational & Technical Support Intern | Albertron Industries | Aug – Nov 2025 |
+| Computer Networks Tutor | IIE MSA | Mar – Oct 2025 |
 
 ---
 
-## 📊 GitHub Activity
+## ✦ Education & Recognition
+
+**Bachelor of Computer and Information Sciences in Application Development**
+
+Emeris (formerly IIE MSA) | 2024 – 2026
+
+- Golden Key International Honour Society
+- Student Top Achiever Award (2024)
+
+---
+
+## Let's Connect ♡
+
+[LinkedIn](https://www.linkedin.com/in/neha-singh12/) • [Email](mailto:neha.singh.04.11.12@gmail.com)
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&rank_icon=github&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F7B6C8&height=100&section=footer" />
 
 </div>
-
----
-
-## 🔗 Connect
-
-- 📧 neha.singh.04.11.12@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/neha-singh12
